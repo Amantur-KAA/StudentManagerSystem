@@ -1,0 +1,4 @@
+1,bem,100.0
+2,amantur,99.0
+1,amantur,70.0
+2,beka,90.0
